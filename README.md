@@ -45,6 +45,7 @@ All solution of leetcode solved by me
 | [0075-sort-colors](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0143-reorder-list) |
 | [0151-reverse-words-in-a-string](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0202-happy-number) |
@@ -104,17 +105,20 @@ All solution of leetcode solved by me
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0234-palindrome-linked-list) |
 ## Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0042-trapping-rain-water) |
+| [0143-reorder-list](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0234-palindrome-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Recursion
 |  |
 | ------- |
+| [0143-reorder-list](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/satyamgiri78/DSA_Leetcode/tree/master/0234-palindrome-linked-list) |
 ## Greedy
 |  |
